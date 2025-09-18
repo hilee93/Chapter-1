@@ -1,7 +1,14 @@
 		가수명		노래명		
 =================================
+        ------ old song list -----
 		YOUNHA		Lonely
 		Monday Kiz	Another Day
 		TAEYEON		그대라는 시
 		GUMMY		기억해줘요 내 모든 날과 그때를
 
+        ------ new song list -----
+
+		HUNTRIX		Golden
+		BlackPink	뛰어
+		폴킴		안녕
+		MC the max  처음처럼
